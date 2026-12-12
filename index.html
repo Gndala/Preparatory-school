@@ -2469,6 +2469,7 @@ function startListeners(){
  FS.collection('meta').doc('counter').onSnapshot(d=>{if(d.exists&&db)db.counter=Math.max(db.counter||0,d.data().n||0)},()=>{});
 }
 
+function fbMsg(e){const c=(e&&e.code)||'',m={'auth/operation-not-allowed':'فعّل Anonymous: Authentication ← Sign-in method ← Anonymous','auth/admin-restricted-operation':'فعّل Anonymous: Authentication ← Sign-in method ← Anonymous','auth/configuration-not-found':'ادخل Authentication في Firebase واضغط Get started ثم فعّل Anonymous','auth/api-key-not-valid.-please-pass-a-valid-api-key.':'مفتاح apiKey غير صحيح','auth/invalid-api-key':'مفتاح apiKey غير صحيح','auth/network-request-failed':'لا يوجد اتصال بالإنترنت','auth/unauthorized-domain':'أضف نطاق الموقع في Authentication ← Settings ← Authorized domains','unavailable':'تعذّر الوصول إلى Firestore — تأكد أنك أنشأت قاعدة Firestore'};return 'تعذّر الاتصال بـ Firebase — '+(m[c]||'تحقق من الإعدادات')+(c?' ['+c+']':'')}
 async function cloudInit(){
  cloud.tried=true;cloud.err=false;
  if(!FIREBASE_CONFIG.apiKey||typeof firebase==='undefined'||!firebase.firestore){cbadge();return}
@@ -2479,7 +2480,7 @@ async function cloudInit(){
   const au=firebase.auth();
   const u=await new Promise(r=>{const un=au.onAuthStateChanged(x=>{un();r(x)})});
   if(!u)await au.signInAnonymously();
- }catch(e){console.error(e);cloud.err=true;cbadge();toast('تعذّر الاتصال بـ Firebase — تحقق من الإعدادات أو الإنترنت');return}
+ }catch(e){console.error(e);cloud.err=true;cbadge();toast(fbMsg(e));return}
  cloud.on=true;startListeners();cbadge()}
 addEventListener('online',()=>{cbadge();if(!cloud.on&&cloud.tried&&FIREBASE_CONFIG.apiKey)cloudInit()});
 addEventListener('offline',cbadge);
