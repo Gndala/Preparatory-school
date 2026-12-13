@@ -351,90 +351,147 @@ table.tb td.tt{font-weight:800}
 .rp .rsig{display:flex;justify-content:space-around;margin-top:14mm;text-align:center;font-size:11px;color:#13203f}
 .rp .rsig .sgl{border-bottom:1.5px dotted #0b1a4a;width:50mm;margin:2mm auto 0}
 
-/* ===== قائمة الدرجات — تصميم جديد ===== */
-.gr{width:194mm;margin:0 auto;color:#15202b;font-family:'Cairo','DejaVu Sans',sans-serif;page-break-after:always;-webkit-print-color-adjust:exact;print-color-adjust:exact;--bw:.4mm;--rh:8.2mm;--fs:12px;--thh:12.5mm;--thf:10.2px}
+/* ===== قائمة الدرجات — تصميم ثلاثي الأبعاد ===== */
+.gr{width:194mm;margin:0 auto;color:#101828;font-family:'Cairo','DejaVu Sans',sans-serif;page-break-after:always;-webkit-print-color-adjust:exact;print-color-adjust:exact;--bw:.4mm;--rh:8.4mm;--fs:12px;--thh:13mm;--thf:10.4px;--lgs:24mm}
 .gr:last-child{page-break-after:auto}.gr *{box-sizing:border-box}
-.gr .gh{position:relative;display:grid;grid-template-columns:auto 1fr 52mm;align-items:center;gap:5mm;padding:3mm 4mm}
-.gr .gh-lg{width:24mm;height:24mm;display:flex;align-items:center;justify-content:center}
+.gr .gh{position:relative;display:grid;grid-template-columns:auto 1fr 50mm;align-items:center;gap:5mm;padding:3mm 5mm}
+.gr .gh-lg{width:var(--lgs);height:var(--lgs);display:flex;align-items:center;justify-content:center;position:relative}
 .gr .gh-lg img{max-width:100%;max-height:100%;object-fit:contain}
-.gr .gh-sc{text-align:center;line-height:1.5}
-.gr .gh-sc .mn{display:block;font-size:10px;color:#4b5563}
-.gr .gh-sc b{display:block;font-size:17px;font-weight:900;color:var(--c1)}
-.gr .gh-sc small{display:block;font-size:9.5px;letter-spacing:.6px;color:var(--c2);font-weight:700}
-.gr .gh-sj{border:.4mm solid var(--c2);border-radius:2mm;overflow:hidden;text-align:center;background:#fff}
+.gr .gh-sc{text-align:center;line-height:1.45;position:relative}
+.gr .gh-sc .mn{display:block;font-size:10px;color:#475467}
+.gr .gh-sc b{display:block;font-size:19px;font-weight:900;color:var(--c1)}
+.gr .gh-sc small{display:block;font-size:9.5px;letter-spacing:.6px;color:var(--c2);font-weight:800}
+.gr .gh-sj{border-radius:2.4mm;overflow:hidden;text-align:center;background:#fff;border:.35mm solid var(--c2)}
 .gr .gh-sj span{display:block;background:var(--t1);color:var(--c1);font-size:10px;font-weight:800;padding:.4mm 0}
 .gr .gh-sj b{display:block;font-size:15px;font-weight:900;color:var(--c1);padding:1mm 2mm;min-height:8mm;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .gr .gh-sj b.bl{border-bottom:.4mm dotted #8a8a8a}
-.gr .gh-tt{text-align:center;font-size:14.5px;font-weight:900;color:var(--c1);margin:2.5mm 0 1.5mm}
-.gr .gh-mt{display:flex;gap:3mm;margin-bottom:3.5mm}
-.gr .gh-mt span{flex:1;text-align:center;font-size:12px;font-weight:800;padding:.7mm 2mm;color:var(--c1);background:var(--t1);border-bottom:.6mm solid var(--c2)}
+.gr .gh-tt{text-align:center;font-size:14.5px;font-weight:900;color:var(--c1);margin:3mm 0 2mm}
+.gr .gh-mt{display:flex;gap:3mm;margin-bottom:4mm}
+.gr .gh-mt span{flex:1;text-align:center;font-size:12px;font-weight:800;padding:.8mm 2mm;color:var(--c1);background:var(--t1)}
 .gr .grf{display:flex;justify-content:space-between;gap:14mm;margin-top:8mm;page-break-inside:avoid}
 .gr .grf>div{flex:1;font-size:12.5px;font-weight:800;color:var(--c1);border-top:.5mm solid var(--c2);padding-top:1.5mm}
 .gr .grf small{display:block;font-size:10.5px;font-weight:600;color:#475467;margin-top:8mm}
 .gr .grf .dl{width:44mm!important;min-width:0!important}
 .gr .dl{display:inline-block;min-width:80mm;height:1em;border-bottom:.45mm dotted currentColor;vertical-align:baseline}
-/* ترويسات */
-.gr.h-stripe .gh{border-right:3.2mm solid var(--c1);background:linear-gradient(270deg,var(--t2),#fff 65%);border-radius:0 2mm 2mm 0;border-top:.3mm solid var(--t1);border-bottom:.3mm solid var(--t1)}
-.gr.h-stripe .gh-sj{border-color:var(--c1)}
-.gr.h-center .gh{display:flex;flex-direction:column;align-items:center;gap:1.5mm;border-bottom:.8mm double var(--c1);padding:2mm 0 3mm}
-.gr.h-center .gh-lg{width:22mm;height:22mm}.gr.h-center .gh-sj{width:70mm}
-.gr.h-boxed .gh{border:.5mm solid var(--c1);padding:0;gap:0;grid-template-columns:30mm 1fr 52mm;align-items:stretch}
-.gr.h-boxed .gh>*{padding:2mm;border-left:.5mm solid var(--c1);display:flex;flex-direction:column;justify-content:center;align-items:center}
-.gr.h-boxed .gh>*:last-child{border-left:0}
-.gr.h-boxed .gh-sj{border-radius:0;border-width:0;background:var(--t2);overflow:visible}
-.gr.h-boxed .gh-sj span{background:none}
-.gr.h-boxed .gh-tt{margin:0;border:.5mm solid var(--c1);border-top:0;background:var(--c1);color:#fff;padding:1.2mm}
-.gr.h-boxed .gh-mt{margin:0;gap:0}.gr.h-boxed .gh-mt span{border:.5mm solid var(--c1);border-top:0;border-left-width:0;background:#fff;border-bottom-width:.5mm}
-.gr.h-boxed .gh-mt span:last-child{border-left-width:.5mm}
-.gr.h-solid .gh{background:var(--c1);color:#fff;border-radius:3mm 3mm 0 0}
-.gr.h-solid .gh-sc .mn{color:#d6dbe6}.gr.h-solid .gh-sc b{color:#fff}.gr.h-solid .gh-sc small{color:var(--ac)}
-.gr.h-solid .gh-lg{background:#fff;border-radius:2mm;padding:1mm}
-.gr.h-solid .gh-sj{border-color:var(--ac)}
-.gr.h-solid .gh-tt{background:var(--c2);color:#fff;margin:0;padding:1.4mm;border-radius:0 0 3mm 3mm}
-.gr.h-solid .gh-mt{margin-top:2.5mm}
-.gr.h-minimal .gh{padding:0 0 2mm;border-bottom:.3mm solid #9aa3af}
-.gr.h-minimal .gh:after{content:'';position:absolute;right:0;bottom:-.3mm;width:50mm;height:.9mm;background:var(--c2)}
-.gr.h-minimal .gh-sj{border:0;border-bottom:.4mm solid var(--c1);border-radius:0}
-.gr.h-minimal .gh-sj span{background:none;font-weight:600}
-.gr.h-minimal .gh-mt span{background:none;border:0;text-align:right;font-weight:700}
-/* جداول */
-.gr table.grtb{width:100%;border-collapse:collapse;table-layout:fixed;font-size:var(--fs)}
-.gr .grtb th{background:var(--bg,var(--c1));color:#fff;font-weight:800;font-size:var(--thf);line-height:1.35;height:var(--thh);padding:0 1mm;border:var(--bw) solid rgba(255,255,255,.45)}
-.gr .grtb td{background:var(--tb,#fff);height:var(--rh);text-align:center;border:var(--bw) solid #c3cad6;overflow:hidden}
-.gr .grtb td.nmc{text-align:right;padding:0 3mm;font-weight:700;white-space:nowrap;text-overflow:ellipsis}
-.gr .grtb td.no{background:var(--bg,var(--c1));color:#fff;font-weight:800}
+/* ---- ترويسة: كريستال ---- */
+.gr.h-crystal .gh{background:linear-gradient(180deg,var(--c2l) 0%,var(--c2) 12%,var(--c1) 58%,var(--c1d) 100%);color:#fff;border-radius:4.5mm;padding:3.4mm 5mm;overflow:hidden;box-shadow:inset 0 .5mm 0 rgba(255,255,255,.55),inset 0 -1mm 1mm rgba(0,0,0,.3),0 1.4mm 0 var(--c1d),0 2.4mm 3mm rgba(0,0,0,.3);margin-bottom:2.4mm}
+.gr.h-crystal .gh:before{content:'';position:absolute;left:0;right:0;top:0;height:46%;background:linear-gradient(180deg,rgba(255,255,255,.38),rgba(255,255,255,.05));border-radius:4.5mm 4.5mm 55% 55%/4.5mm 4.5mm 9mm 9mm;pointer-events:none}
+.gr.h-crystal .gh>*{position:relative}
+.gr.h-crystal .gh-lg{background:radial-gradient(circle at 34% 28%,#fff,#e6ebf3 70%);border-radius:50%;padding:1.6mm;box-shadow:0 0 0 .9mm var(--ac),0 0 0 1.5mm rgba(0,0,0,.25),0 1.2mm 2mm rgba(0,0,0,.45),inset 0 -.9mm 1.4mm rgba(0,0,0,.18)}
+.gr.h-crystal .gh-sc .mn{color:rgba(255,255,255,.88)}
+.gr.h-crystal .gh-sc b{color:#fff;text-shadow:0 .3mm 0 rgba(0,0,0,.4),0 .9mm 1.3mm rgba(0,0,0,.35)}
+.gr.h-crystal .gh-sc small{color:var(--ac);text-shadow:0 .2mm 0 rgba(0,0,0,.4)}
+.gr.h-crystal .gh-sj{border:0;background:linear-gradient(180deg,#fff,#e9eef6);box-shadow:0 .8mm 0 rgba(0,0,0,.28),0 1.4mm 1.6mm rgba(0,0,0,.25)}
+.gr.h-crystal .gh-sj span{background:var(--ac);color:#1a1a1a}
+.gr.h-crystal .gh-tt{display:table;margin:4.5mm auto 2.4mm;padding:1.2mm 9mm;border-radius:99mm;background:linear-gradient(180deg,#fff,#e6ebf3);color:var(--c1);box-shadow:0 .8mm 0 var(--c2),0 1.5mm 1.8mm rgba(0,0,0,.28),inset 0 .3mm 0 #fff}
+.gr.h-crystal .gh-mt{margin-top:3mm;gap:3.5mm}
+.gr.h-crystal .gh-mt span{border-radius:2.2mm;background:linear-gradient(180deg,#fff,var(--t1));box-shadow:0 .7mm 0 var(--c2),0 1.2mm 1.4mm rgba(0,0,0,.2)}
+/* ---- ترويسة: شريط ثلاثي الأبعاد ---- */
+.gr.h-ribbon .gh{display:block;height:31mm;padding:0;margin:0 0 4mm}
+.gr.h-ribbon .gh-sc{position:absolute;left:3mm;right:12mm;top:4.5mm;bottom:4.5mm;display:flex;flex-direction:column;justify-content:center;padding:0 42mm 0 36mm;background:linear-gradient(180deg,var(--c2l),var(--c2) 14%,var(--c1) 58%,var(--c1d));border-radius:1.6mm;box-shadow:inset 0 .5mm 0 rgba(255,255,255,.55),inset 0 -.8mm 1mm rgba(0,0,0,.28),0 1.3mm 0 var(--c1d),0 2.2mm 2.6mm rgba(0,0,0,.35)}
+.gr.h-ribbon .gh-sc:after{content:'';position:absolute;left:0;bottom:-3.4mm;width:7mm;height:2.1mm;background:var(--c1d);clip-path:polygon(0 0,100% 0,100% 100%)}
+.gr.h-ribbon .gh-sc .mn{color:rgba(255,255,255,.88)}
+.gr.h-ribbon .gh-sc b{color:#fff;text-shadow:0 .3mm 0 rgba(0,0,0,.4),0 .9mm 1.3mm rgba(0,0,0,.35)}
+.gr.h-ribbon .gh-sc small{color:var(--ac)}
+.gr.h-ribbon .gh-lg{position:absolute;right:0;top:.5mm;width:30mm;height:30mm;z-index:3;background:radial-gradient(circle at 34% 28%,#fff,#e4e9f2 72%);border-radius:50%;padding:2.2mm;box-shadow:0 0 0 1mm var(--ac),0 0 0 1.8mm var(--c1d),0 1.6mm 2.4mm rgba(0,0,0,.4),inset 0 -1mm 1.6mm rgba(0,0,0,.16)}
+.gr.h-ribbon .gh-sj{position:absolute;left:8mm;top:50%;margin-top:-7.6mm;width:31mm;z-index:2;border:0;background:linear-gradient(180deg,#fff,#e9eef6);box-shadow:0 .7mm 0 rgba(0,0,0,.3),0 1.2mm 1.4mm rgba(0,0,0,.25)}
+.gr.h-ribbon .gh-sj span{background:var(--ac);color:#1a1a1a;font-size:9px}.gr.h-ribbon .gh-sj b{font-size:13px;min-height:6.5mm;padding:.8mm 1mm}
+.gr.h-ribbon .gh-tt{display:table;margin:5mm auto 2mm;padding:1.1mm 9mm;border-radius:1.6mm;background:linear-gradient(180deg,var(--c2),var(--c1));color:#fff;box-shadow:inset 0 .4mm 0 rgba(255,255,255,.5),0 .9mm 0 var(--c1d),0 1.6mm 1.8mm rgba(0,0,0,.28);text-shadow:0 .25mm 0 rgba(0,0,0,.4)}
+.gr.h-ribbon .gh-mt span{border-radius:1.6mm;background:linear-gradient(180deg,#fff,var(--t1));box-shadow:0 .7mm 0 var(--c2),0 1.2mm 1.4mm rgba(0,0,0,.2)}
+/* ---- ترويسة: قوس مع ميدالية ---- */
+.gr.h-arch .gh{display:block;height:35mm;margin:0 0 15mm;padding:0;background:linear-gradient(180deg,var(--c2),var(--c1) 55%,var(--c1d));border-radius:3mm 3mm 50% 50%/3mm 3mm 11mm 11mm;box-shadow:inset 0 .6mm 0 rgba(255,255,255,.45),0 1.6mm 0 var(--c1d),0 2.6mm 3mm rgba(0,0,0,.3)}
+.gr.h-arch .gh-sc{position:absolute;left:46mm;right:46mm;top:4mm}
+.gr.h-arch .gh-sc .mn{color:rgba(255,255,255,.88)}.gr.h-arch .gh-sc b{color:#fff;text-shadow:0 .3mm 0 rgba(0,0,0,.4),0 .9mm 1.3mm rgba(0,0,0,.35)}.gr.h-arch .gh-sc small{color:var(--ac)}
+.gr.h-arch .gh-lg{position:absolute;left:50%;bottom:-14mm;margin-left:-14mm;width:28mm;height:28mm;z-index:3;background:radial-gradient(circle at 34% 28%,#fff,#e4e9f2 72%);border-radius:50%;padding:2.2mm;box-shadow:0 0 0 1mm var(--ac),0 0 0 1.8mm var(--c1d),0 1.6mm 2.4mm rgba(0,0,0,.4),inset 0 -1mm 1.6mm rgba(0,0,0,.16)}
+.gr.h-arch .gh-sj{position:absolute;left:6mm;top:6mm;width:38mm;border:0;background:linear-gradient(180deg,#fff,#e9eef6);box-shadow:0 .8mm 0 rgba(0,0,0,.28),0 1.4mm 1.6mm rgba(0,0,0,.25)}
+.gr.h-arch .gh-sj span{background:var(--ac);color:#1a1a1a}
+.gr.h-arch .gh-tt{display:table;margin:0 auto 2.4mm;padding:1.2mm 9mm;border-radius:99mm;background:linear-gradient(180deg,var(--c2),var(--c1));color:#fff;box-shadow:inset 0 .4mm 0 rgba(255,255,255,.5),0 .9mm 0 var(--c1d),0 1.6mm 1.8mm rgba(0,0,0,.28);text-shadow:0 .25mm 0 rgba(0,0,0,.4)}
+.gr.h-arch .gh-mt span{border-radius:2.2mm;background:linear-gradient(180deg,#fff,var(--t1));box-shadow:0 .7mm 0 var(--c2),0 1.2mm 1.4mm rgba(0,0,0,.2)}
+/* ---- ترويسة: زجاجية ---- */
+.gr.h-glass .gh{background:linear-gradient(135deg,#fff 0%,var(--t2) 60%,var(--t1));border-radius:4mm;border:.35mm solid rgba(16,24,40,.1);border-top:1.8mm solid var(--c2);box-shadow:inset 0 .6mm 0 #fff,0 1.2mm 0 var(--t1),0 2.2mm 3mm rgba(16,24,40,.22);padding:3.4mm 5mm;margin-bottom:2mm}
+.gr.h-glass .gh-lg{background:#fff;border-radius:3.5mm;padding:1.4mm;box-shadow:0 0 0 .35mm var(--t1),0 1.2mm 2mm rgba(0,0,0,.3)}
+.gr.h-glass .gh-sj{background:linear-gradient(180deg,var(--c2),var(--c1));border:0;box-shadow:0 .8mm 0 var(--c1d),0 1.4mm 1.6mm rgba(0,0,0,.25)}
+.gr.h-glass .gh-sj span{background:rgba(255,255,255,.2);color:#fff}.gr.h-glass .gh-sj b{color:#fff;text-shadow:0 .3mm 0 rgba(0,0,0,.3)}
+.gr.h-glass .gh-tt{display:table;margin:4.5mm auto 2.4mm;padding:1.2mm 9mm;border-radius:99mm;background:linear-gradient(180deg,var(--c2),var(--c1));color:#fff;box-shadow:inset 0 .4mm 0 rgba(255,255,255,.5),0 .9mm 0 var(--c1d),0 1.6mm 1.8mm rgba(0,0,0,.25);text-shadow:0 .25mm 0 rgba(0,0,0,.35)}
+.gr.h-glass .gh-mt span{background:#fff;border-radius:2.2mm;box-shadow:0 .7mm 0 var(--t1),0 1.2mm 1.4mm rgba(0,0,0,.14),inset 0 0 0 .3mm var(--t1)}
+/* ---- ترويسة: كتل صلبة ---- */
+.gr.h-slab .gh{background:var(--t1);border:.7mm solid var(--c1d);border-radius:2mm;box-shadow:2.4mm 2.4mm 0 var(--c1);padding:3.2mm 5mm;margin:0 2.4mm 2.4mm 0}
+.gr.h-slab .gh-lg{background:#fff;border:.7mm solid var(--c1d);border-radius:2mm;box-shadow:1.4mm 1.4mm 0 var(--ac);padding:1mm}
+.gr.h-slab .gh-sj{background:var(--ac);border:.7mm solid var(--c1d);border-radius:1.6mm;box-shadow:1.2mm 1.2mm 0 var(--c1)}
+.gr.h-slab .gh-sj span{background:var(--c1);color:#fff}.gr.h-slab .gh-sj b{color:#111}
+.gr.h-slab .gh-tt{display:table;margin:5mm auto 2.6mm;padding:1mm 8mm;background:var(--c1);color:#fff;border:.7mm solid var(--c1d);box-shadow:1.4mm 1.4mm 0 var(--ac);border-radius:1.6mm}
+.gr.h-slab .gh-mt{margin-right:1.4mm;gap:4mm}.gr.h-slab .gh-mt span{background:#fff;border:.6mm solid var(--c1d);box-shadow:1.1mm 1.1mm 0 var(--c1);border-radius:1.4mm}
+/* ---- ترويسة: نقش بارز ---- */
+.gr.h-emboss .gh{background:linear-gradient(180deg,#fff,var(--t1));border-radius:3mm;border:.4mm solid var(--c2);box-shadow:inset 0 .5mm 0 #fff,inset 0 -1.2mm 0 var(--t1),0 1.2mm 0 var(--c2),0 2.2mm 2.6mm rgba(0,0,0,.22);padding:3.4mm 5mm;margin-bottom:2mm}
+.gr.h-emboss .gh-lg{background:radial-gradient(circle at 34% 28%,#fff,var(--t1) 80%);border-radius:50%;padding:1.6mm;box-shadow:0 0 0 .8mm var(--c2),0 0 0 1.4mm #fff,0 1.2mm 2mm rgba(0,0,0,.35),inset 0 -.8mm 1.2mm rgba(0,0,0,.15)}
+.gr.h-emboss .gh-sc b{color:var(--c1);font-size:21px;text-shadow:.2mm .2mm 0 #fff,.45mm .45mm 0 var(--c2),.7mm .7mm 0 var(--c2),1.4mm 1.7mm 1.4mm rgba(0,0,0,.28)}
+.gr.h-emboss .gh-sj{background:var(--t1);border:0;box-shadow:inset 0 .6mm 1.2mm rgba(0,0,0,.28),inset 0 0 0 .3mm var(--c2),0 .3mm 0 #fff}
+.gr.h-emboss .gh-sj span{background:none}
+.gr.h-emboss .gh-tt{display:flex;align-items:center;gap:4mm;margin:4.5mm 6mm 2.4mm;text-shadow:.2mm .2mm 0 #fff,.45mm .45mm 0 var(--c2),1mm 1.3mm 1.1mm rgba(0,0,0,.25)}
+.gr.h-emboss .gh-tt:before,.gr.h-emboss .gh-tt:after{content:'';flex:1;height:1.1mm;background:linear-gradient(180deg,var(--c2l),var(--c1d));border-radius:1mm;box-shadow:0 .4mm .6mm rgba(0,0,0,.3)}
+.gr.h-emboss .gh-tt{justify-content:center;white-space:nowrap}
+.gr.h-emboss .gh-mt span{background:var(--t1);border-radius:2mm;box-shadow:inset 0 .5mm 1mm rgba(0,0,0,.2),0 .3mm 0 #fff}
+/* ---- ترويسة: بسيطة (توفير حبر) ---- */
+.gr.h-plain .gh{border-bottom:.5mm solid #000;padding:2mm 0}
+.gr.h-plain .gh-sj{border:.3mm solid #000;border-radius:0}.gr.h-plain .gh-sj span{background:none}
+.gr.h-plain .gh-mt span{background:none;border:.3mm solid #000}
+/* ---- حجم الترويسة ---- */
+.gr.hs-1 .gh,.gr.hs-1 .gh-tt,.gr.hs-1 .gh-mt{zoom:.8}
+.gr.hs-2 .gh,.gr.hs-2 .gh-tt,.gr.hs-2 .gh-mt{zoom:.62}
+.gr.hs-2 .gh-sc .mn,.gr.hs-2 .gh-sc small{display:none}
+/* ---- الجداول ---- */
+.gr table.grtb{width:100%;border-collapse:separate;border-spacing:0;table-layout:fixed;font-size:var(--fs)}
+.gr .grtb th{background:var(--bg,var(--c1));color:#fff;font-weight:800;font-size:var(--thf);line-height:1.35;height:var(--thh);padding:0 1mm;text-align:center}
+.gr .grtb td{background:var(--tb,#fff);height:var(--rh);text-align:center;padding:0}
+.gr .grtb td.nmc{text-align:right;padding:0 1.8mm;font-weight:800;white-space:nowrap;overflow:visible}
+.gr .grtb td.nmc.wr{white-space:normal;line-height:1.2}
+.gr .grtb td.no{font-weight:900;color:#fff;background:var(--bg,var(--c1))}
 .gr .grtb thead{display:table-header-group}.gr .grtb tr{page-break-inside:avoid}
-.gr.t-zebra .grtb td{background:#fff;border-width:0 0 var(--bw) 0;border-color:#d5dae3}
-.gr.t-zebra .grtb tbody tr:nth-child(even) td:not(.no){background:var(--t2)}
-.gr.t-zebra .grtb th{border-width:0 var(--bw) 0 0;border-color:rgba(255,255,255,.35)}
-.gr.t-zebra .grtb td.no,.gr.t-zebra .grtb tbody tr:nth-child(even) td.no{background:var(--t1);color:var(--c1);font-weight:900}
-.gr.t-grid .grtb td{border:var(--bw) solid var(--c1)}
-.gr.t-grid .grtb th{background:var(--t1);color:var(--c1);border:var(--bw) solid var(--c1)}
+/* neo */
+.gr.t-neo .grtb th{background:linear-gradient(180deg,var(--bgl,var(--c2l)) 0%,var(--bg,var(--c1)) 52%,var(--bgd,var(--c1d)) 100%);box-shadow:inset 0 .4mm 0 rgba(255,255,255,.5),inset 0 -.5mm 0 rgba(0,0,0,.3);border-left:var(--bw) solid rgba(0,0,0,.22);text-shadow:0 .25mm 0 rgba(0,0,0,.4)}
+.gr.t-neo .grtb th:first-child{border-radius:0 2.2mm 0 0}.gr.t-neo .grtb th:last-child{border-radius:2.2mm 0 0 0;border-left:0}
+.gr.t-neo .grtb td{background:#fff;border-bottom:var(--bw) solid #d3d9e4;border-left:var(--bw) solid #e3e7ee}
+.gr.t-neo .grtb td:last-child{border-left:0}
+.gr.t-neo .grtb tbody tr:nth-child(even) td:not(.no){background:linear-gradient(180deg,var(--t2),var(--t1))}
+.gr.t-neo .grtb td.no{background:linear-gradient(180deg,var(--bgl,var(--c2l)),var(--bg,var(--c1)) 60%,var(--bgd,var(--c1d)));box-shadow:inset 0 .3mm 0 rgba(255,255,255,.5),inset 0 -.4mm 0 rgba(0,0,0,.28);text-shadow:0 .2mm 0 rgba(0,0,0,.4);border-left:0}
+.gr.t-neo .grtb tbody tr:last-child td{border-bottom:.6mm solid var(--c1)}
+/* glass */
+.gr.t-glass .grtb th{background:linear-gradient(180deg,var(--bg,var(--c2)),var(--bgd,var(--c1)));box-shadow:inset 0 .35mm 0 rgba(255,255,255,.45);border-left:.3mm solid rgba(255,255,255,.35)}
+.gr.t-glass .grtb th:first-child{border-radius:0 2.6mm 0 0}.gr.t-glass .grtb th:last-child{border-radius:2.6mm 0 0 0;border-left:0}
+.gr.t-glass .grtb td{background:#fff;border-bottom:.3mm solid #e2e7ef}
+.gr.t-glass .grtb tbody tr:nth-child(even) td:not(.no){background:var(--t2)}
+.gr.t-glass .grtb td.no{background:var(--t1);color:var(--c1);border-right:1.3mm solid var(--bg,var(--c2))}
+.gr.t-glass .grtb tbody tr:last-child td{border-bottom:.5mm solid var(--c2)}
+/* cards */
+.gr.t-cards table.grtb{border-spacing:0 1.2mm;margin-top:-1.2mm}
+.gr.t-cards .grtb th{border-radius:2.4mm;background:linear-gradient(180deg,var(--bgl,var(--c2l)),var(--bg,var(--c1)) 55%,var(--bgd,var(--c1d)));box-shadow:inset 0 .4mm 0 rgba(255,255,255,.5),0 .5mm 0 var(--bgd,var(--c1d));margin:0}
+.gr.t-cards .grtb td{background:linear-gradient(180deg,#fff,var(--t2));border-top:var(--bw) solid #dfe4ec;border-bottom:var(--bw) solid #c9d1de}
+.gr.t-cards .grtb td:first-child{border-radius:0 2.6mm 2.6mm 0;border-right:var(--bw) solid #dfe4ec}
+.gr.t-cards .grtb td:last-child{border-radius:2.6mm 0 0 2.6mm;border-left:var(--bw) solid #dfe4ec}
+.gr.t-cards .grtb td.no{background:linear-gradient(180deg,var(--bgl,var(--c2l)),var(--bg,var(--c1)) 60%,var(--bgd,var(--c1d)));box-shadow:inset 0 .3mm 0 rgba(255,255,255,.5);text-shadow:0 .2mm 0 rgba(0,0,0,.4)}
+/* grid */
+.gr.t-grid table.grtb{border-top:var(--bw) solid var(--c1);border-right:var(--bw) solid var(--c1)}
+.gr.t-grid .grtb th{background:linear-gradient(180deg,#fff,var(--t1));color:var(--c1);border-left:var(--bw) solid var(--c1);border-bottom:.8mm solid var(--c1)}
+.gr.t-grid .grtb td{border-left:var(--bw) solid var(--c1);border-bottom:var(--bw) solid var(--c1)}
 .gr.t-grid .grtb td.no{background:var(--t1);color:var(--c1)}
-.gr.t-soft table.grtb{border-collapse:separate;border-spacing:0 1.1mm}
-.gr.t-soft .grtb td,.gr.t-soft .grtb th{border:0}
-.gr.t-soft .grtb td{box-shadow:inset 0 0 0 var(--bw) #cfd6e2}
-.gr.t-soft .grtb th:first-child,.gr.t-soft .grtb td:first-child{border-radius:0 2.5mm 2.5mm 0}
-.gr.t-soft .grtb th:last-child,.gr.t-soft .grtb td:last-child{border-radius:2.5mm 0 0 2.5mm}
-.gr.t-bold table.grtb{border:.9mm solid var(--c1)}
-.gr.t-bold .grtb th{border:var(--bw) solid var(--c1);border-bottom:.9mm solid var(--ac)}
-.gr.t-bold .grtb td{border:var(--bw) solid var(--c1)}
+/* bold */
+.gr.t-bold table.grtb{border:.9mm solid var(--c1);border-radius:2mm;overflow:hidden}
+.gr.t-bold .grtb th{border-left:var(--bw) solid rgba(255,255,255,.4);border-bottom:.9mm solid var(--ac)}
+.gr.t-bold .grtb td{border-left:var(--bw) solid var(--c1);border-bottom:var(--bw) solid var(--c1)}
 .gr.t-bold .grtb tbody tr:nth-child(5n) td{border-bottom-width:.7mm}
-.gr.t-lined .grtb th{background:none;color:var(--c1);border:0;border-bottom:.8mm solid var(--c1);font-weight:900}
-.gr.t-lined .grtb td{background:none;border:0;border-bottom:var(--bw) dotted #6b7280}
+/* lined */
+.gr.t-lined .grtb th{background:none;color:var(--c1);border-bottom:.8mm solid var(--c1);font-weight:900}
+.gr.t-lined .grtb td{background:none;border-bottom:var(--bw) dotted #6b7280}
 .gr.t-lined .grtb td.no{background:none;color:var(--c2);font-weight:900}
-.gr.t-flat .grtb th,.gr.t-flat .grtb td,.gr.t-flat .grtb td.no{background:#fff;color:#000;border:var(--bw) solid #000}
-.gr.t-flat .gh,.gr.t-flat .gh-tt,.gr.t-flat .gh-sj span,.gr.t-flat .gh-mt span{background:#fff;color:#000}
-.gr.t-flat .gh *{color:#000!important}
-.gr.t-flat .gh-lg{background:#fff}
-/* سماكة الخطوط / حجم الخلايا / حجم الترويسة */
+/* flat */
+.gr.t-flat .grtb th,.gr.t-flat .grtb td,.gr.t-flat .grtb td.no{background:#fff;color:#000;border:var(--bw) solid #000;box-shadow:none;text-shadow:none}
+.gr.t-flat .gh,.gr.t-flat .gh-tt,.gr.t-flat .gh-sj span,.gr.t-flat .gh-mt span,.gr.t-flat .gh-lg,.gr.t-flat .gh-sj,.gr.t-flat .gh-sc{background:#fff!important;color:#000!important;box-shadow:none!important;text-shadow:none!important;border-color:#000!important}
+.gr.t-flat .gh *{color:#000!important;text-shadow:none!important}
+.gr.rb:not(.t-flat):not(.t-lined) .grtb td:not(.no){background:var(--tb)!important}
+/* سماكة الخطوط / حجم الخلايا */
 .gr.bw-1{--bw:.26mm}.gr.bw-2{--bw:.4mm}.gr.bw-3{--bw:.7mm}.gr.bw-4{--bw:1.1mm}
-.gr.rs-2{--rh:9.6mm;--fs:14px;--thf:11px;--thh:14mm}
-.gr.rs-3{--rh:11.2mm;--fs:16px;--thf:12px;--thh:15.5mm}
-.gr.hs-1 .gh{padding:1.8mm 3mm;gap:3mm}.gr.hs-1 .gh-lg{width:15mm;height:15mm}.gr.hs-1 .gh-sc b{font-size:13.5px}.gr.hs-1 .gh-sc .mn,.gr.hs-1 .gh-sc small{font-size:8.5px}
-.gr.hs-1 .gh-sj b{font-size:12.5px;min-height:6mm;padding:.5mm 2mm}.gr.hs-1 .gh-tt{font-size:12px;margin:1.5mm 0 1mm}.gr.hs-1 .gh-mt{margin-bottom:2mm}.gr.hs-1 .gh-mt span{font-size:10.5px}
-.gr.hs-2 .gh{padding:1mm 2mm;gap:2mm}.gr.hs-2 .gh-lg{width:10mm;height:10mm}.gr.hs-2 .gh-sc .mn,.gr.hs-2 .gh-sc small,.gr.hs-2 .gh-sj span{display:none}
-.gr.hs-2 .gh-sc b{font-size:12px}.gr.hs-2 .gh-sj b{font-size:11.5px;min-height:5mm;padding:.3mm 2mm}.gr.hs-2 .gh-tt{font-size:11px;margin:1mm 0}.gr.hs-2 .gh-mt{margin-bottom:1.5mm}.gr.hs-2 .gh-mt span{font-size:10px;padding:.2mm 1mm}
+.gr.rs-2{--rh:9.8mm;--fs:14px;--thf:11.4px;--thh:14.5mm}
+.gr.rs-3{--rh:11.4mm;--fs:16px;--thf:12.4px;--thh:16mm}
 .gzpv{position:relative;overflow:hidden;border-radius:10px;background:#fff;border:1px solid rgba(255,255,255,.25);margin-top:8px}
 .gzpv .gz{position:absolute;top:0;right:0;transform-origin:top right;pointer-events:none}
 .gzth{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px;max-height:330px;overflow-y:auto;padding:3px}
@@ -893,15 +950,16 @@ function editStudent(id,cls,sec){askAdmin(()=>{
  <label>الاسم الكامل</label><input id="eN" value="${esc(s.name)}">
  <div class="two"><div><label>رقم القيد</label><input id="eR" value="${esc(s.reg)}" inputmode="numeric"></div><div><label>الصفحة</label><input id="eP" value="${esc(s.page)}" inputmode="numeric"></div></div>
  <div class="two"><div><label>الصف</label><input id="eC" list="dc" value="${esc(s.cls)}"></div><div><label>الشعبة</label><input id="eS" list="ds" value="${esc(s.sec)}"></div></div>
+ <label style="display:flex;gap:8px;align-items:center;margin-top:12px;font-size:14px"><input type="checkbox" id="eX" style="width:auto" ${s.ext?'checked':''}> طالب انتساب (تُكتب «انتساب» في عمود الحالة بقوائم الدرجات)</label>
  <datalist id="dc">${Object.keys(db.structure).map(c=>`<option value="${esc(c)}">`).join('')}</datalist><datalist id="ds">${[...new Set(Object.values(db.structure).flat())].map(c=>`<option value="${esc(c)}">`).join('')}</datalist>
  <div class="btns" style="margin-top:16px"><button class="btn gold" onclick="saveStudent(${id?`'${id}'`:'null'})">حفظ</button><button class="btn" onclick="closeModal()">إلغاء</button></div>`);
 },2)}
 function setPh(d){tmpPhoto=d;$('#edph').innerHTML=d?`<img src="${d}">`:'لا توجد صورة'}
 function saveStudent(id){
- const name=$('#eN').value.trim(),cls=$('#eC').value.trim(),sec=$('#eS').value.trim();
+ const es=extSplit($('#eN').value),name=es.n,cls=$('#eC').value.trim(),sec=$('#eS').value.trim();
  if(!name||!cls||!sec){toast('الاسم والصف والشعبة مطلوبة');return}
  if(/[|\/]/.test(cls+sec)){toast('لا تستخدم الرمزين | أو / في الصف والشعبة');return}
- const o={name,reg:$('#eR').value.trim(),page:$('#eP').value.trim(),cls,sec,photo:tmpPhoto};
+ const o={name,reg:$('#eR').value.trim(),page:$('#eP').value.trim(),cls,sec,photo:tmpPhoto,ext:($('#eX').checked||es.e)?1:0};
  if(id){const st=db.students.find(x=>x.id===id),oc=st.cls,os=st.sec;Object.assign(st,o);if(oc!==cls||os!==sec){st.cls=oc;st.sec=os;recMove(st,cls,sec,todayStr());logA('نقل طالب',`${name}: ${oc} / ${os} ← ${cls} / ${sec}`)}}else db.students.push({id:uid(),...o});
  logA(id?'تعديل بيانات طالب':'إضافة طالب',`${name} — ${cls} / ${sec}`);ensureStruct(cls,sec);save();closeModal();toast('تم الحفظ ✓');render();
 }
@@ -1596,7 +1654,7 @@ function buildStars(){
 function starInfo(s){if(!_stm)_stm=buildStars();return _stm[s.id]||{pos:0,neg:0,bn:0,lv:0}}
 const stars=s=>starInfo(s).lv;
 const plate=s=>{const l=stars(s);return l?' plate st'+l:''};
-const stBadge=s=>{const l=stars(s);return l?`<span class="stbd">★ ${l}</span>`:''};
+const stBadge=s=>{const l=stars(s);return (s.ext?'<span class="stbd" style="background:linear-gradient(135deg,#0ea5e9,#2563eb);color:#fff">انتساب</span>':'')+(l?`<span class="stbd">★ ${l}</span>`:'')};
 function starCard(s){
  const i=starInfo(s),l=i.lv;
  return `<div class="card"><h3 style="margin-top:0">⭐ نظام النجمات</h3>
@@ -1863,43 +1921,45 @@ const GR_TH={
  magenta:{n:'ماجنتا',c1:'#6a0f49',c2:'#d6336c',ac:'#ffd43b',t1:'#fbe3ee',t2:'#fef4f8'},
  steel:{n:'فولاذي',c1:'#1f2d3d',c2:'#4a6fa5',ac:'#f4a261',t1:'#e3eaf3',t2:'#f5f8fb'},
  rainbow:{n:'ملوّن — ألوان متعددة',c1:'#0b4f5c',c2:'#7c3aed',ac:'#fbbf24',t1:'#f1eaff',t2:'#faf7ff'}};
-const GR_HD={stripe:'شريط جانبي',center:'ترويسة مركزية',boxed:'مربعات رسمية',solid:'كتلة ملوّنة',minimal:'بسيط خفيف'};
-const GR_TB={zebra:'مخطط بالتناوب',grid:'شبكة رسمية',soft:'صفوف مستديرة',bold:'حدود عريضة',lined:'سطور دفتر',flat:'مسطّح (توفير حبر)'};
+const GR_HD={crystal:'كريستال ثلاثي الأبعاد',ribbon:'شريط مع ميدالية',arch:'قوس بارز مع ميدالية',glass:'زجاجي عصري',slab:'كتل صلبة بارزة',emboss:'نقش بارز',plain:'بسيط (توفير حبر)'};
+const GR_TB={neo:'ثلاثي الأبعاد (متدرّج)',glass:'زجاجي عصري',cards:'بطاقات بارزة',grid:'شبكة رسمية',bold:'حدود عريضة',lined:'سطور دفتر',flat:'مسطّح (توفير حبر)'};
 const GR_RB=[['#0b4f5c','#1b9aaa'],['#0f766e','#2dd4bf'],['#6d28d9','#a78bfa'],['#1d4ed8','#60a5fa'],['#15803d','#4ade80'],['#c2410c','#fb923c'],['#be185d','#f472b6'],['#b91c1c','#f87171'],['#a16207','#facc15']];
 const GR_RT=['#e8eeff','#e0faf6','#f1e9ff','#e5efff','#e6f8ec','#ffeedd','#ffe8f3','#ffe7e7','#fff6cc'];
 const GR_HEADS=['ت','اسم الطالب','الحالة','معدل النصف الأول','نصف السنة','معدل النصف الثاني','السعي السنوي','درجة الامتحان النهائي','الدرجة النهائية'];
 function grCols(extra,reg){
- const base=[8,60,16,19,17,19,17,19,19];
+ const base=[8,60,16,15.5,15,15.5,15,16,16];
  const ex=(extra||[]).filter(e=>e&&e.n).map((e,k)=>({h:e.n,i:9+k,x:true,a:Math.max(1,Math.min(8,+e.a||8))}));
  const cols=[];
- GR_HEADS.forEach((h,i)=>{cols.push({h,i,w:base[i],x:false});if(i===1&&reg){cols.push({h:'رقم القيد',i:20,w:16,x:false});cols.push({h:'الصفحة',i:21,w:13,x:false})}ex.filter(e=>e.a===i).forEach(e=>cols.push(Object.assign({w:17},e)))});
- const k=ex.length;
- if(k||reg){
-  const w=k<=2?17:k===3?15:13;cols.forEach(c=>{if(c.x)c.w=w});
-  let others=cols.filter(c=>c.i!==1).reduce((a,c)=>a+c.w,0);
-  if(194-others<40){const f=(194-40)/others;cols.forEach(c=>{if(c.i!==1)c.w=Math.round(c.w*f*10)/10});others=cols.filter(c=>c.i!==1).reduce((a,c)=>a+c.w,0)}
-  cols.find(c=>c.i===1).w=Math.round((194-others)*10)/10}
+ GR_HEADS.forEach((h,i)=>{cols.push({h,i,w:base[i],x:false});if(i===1&&reg){cols.push({h:'رقم القيد',i:20,w:13,x:false});cols.push({h:'الصفحة',i:21,w:12.5,x:false})}ex.filter(e=>e.a===i).forEach(e=>cols.push(Object.assign({w:15},e)))});
+ const k=ex.length,w=k<=2?15:k===3?13:12;cols.forEach(c=>{if(c.x)c.w=w});
+ let others=cols.filter(c=>c.i!==1).reduce((a,c)=>a+c.w,0);
+ if(194-others<52){const f=(194-52)/others;cols.forEach(c=>{if(c.i!==1)c.w=Math.round(c.w*f*10)/10});others=cols.filter(c=>c.i!==1).reduce((a,c)=>a+c.w,0)}
+ cols.find(c=>c.i===1).w=Math.round((194-others)*10)/10;
  return cols}
+const grSh=(h,p)=>{const n=parseInt(h.slice(1),16);let r=n>>16,g=n>>8&255,b=n&255;const f=p<0?0:255,t=Math.abs(p);r=Math.round((f-r)*t+r);g=Math.round((f-g)*t+g);b=Math.round((f-b)*t+b);return '#'+((1<<24)+(r<<16)+(g<<8)+b).toString(16).slice(1)};
 function grPrep(o){
  const t=GR_TH[o.th]||GR_TH.teal,rb=o.th==='rainbow',cols=grCols(o.extra,o.reg);
- const bg=(c,j)=>{const p=rb?GR_RB[(c.x?5+j:c.i)%9]:[t.c1,t.c2];return `--bg:${p[0]}`};
+ const bg=(c,j)=>{const p=rb?GR_RB[(c.x?5+j:c.i)%9]:[t.c1,t.c2],d=p[0];return `--bg:${d};--bgl:${grSh(d,.38)};--bgd:${grSh(d,-.32)}`};
  const tb=(c,j)=>c.x?(rb?GR_RT[(5+j)%9]:(j%2?t.t2:t.t1)):(rb?GR_RT[c.i%9]:(c.i>=3?(c.i%2?t.t1:t.t2):'#fff'));
- const cls=`gr h-${GR_HD[o.hd]?o.hd:'stripe'} t-${GR_TB[o.tb]?o.tb:'zebra'} bw-${o.bw||2} rs-${o.rs||1} hs-${o.hs||0}`,vars=`--c1:${t.c1};--c2:${t.c2};--ac:${t.ac};--t1:${t.t1};--t2:${t.t2}`;
+ const cls=`gr${rb?' rb':''} h-${GR_HD[o.hd]?o.hd:'crystal'} t-${GR_TB[o.tb]?o.tb:'neo'} bw-${o.bw||2} rs-${o.rs||1} hs-${o.hs||0}`,vars=`--c1:${t.c1};--c2:${t.c2};--ac:${t.ac};--t1:${t.t1};--t2:${t.t2};--c1d:${grSh(t.c1,-.38)};--c1l:${grSh(t.c1,.25)};--c2l:${grSh(t.c2,.4)};--c2d:${grSh(t.c2,-.25)}`;
+ /* اسم الطالب: يُصغَّر الخط تلقائياً حتى يظهر كاملاً دون قطع */
+ const fsb=[12,14,16][(+o.rs||1)-1]||12,nw=cols.find(c=>c.i===1).w*3.7795-15,cv=(window.__grcv=window.__grcv||document.createElement('canvas').getContext('2d'));
+ const fit=name=>{if(!name)return'';cv.font='800 100px Cairo,"DejaVu Sans",Tahoma,sans-serif';const w=cv.measureText(name).width/100;if(w*fsb<=nw*.93)return'';const f=Math.floor(nw*.93/w*10)/10;return f>=9.5?` style="--tb:#fff;font-size:${f}px"`:' class="nmc wr" style="--tb:#fff;font-size:10px"'};
  const row=r=>`<tr>${cols.map((c,j)=>{
   if(c.i===0)return `<td class="no" style="${bg(c,j)}">${r.n}</td>`;
-  if(c.i===1)return `<td class="nmc" style="--tb:#fff">${esc(r.name)}</td>`;
+  if(c.i===1){const f=fit(r.name);return f.startsWith(' class')?`<td${f}>${esc(r.name)}</td>`:`<td class="nmc"${f||' style="--tb:#fff"'}>${esc(r.name)}</td>`}
   if(c.i===2)return `<td style="--tb:${tb(c,j)}">${esc(r.st||'')}</td>`;
   if(c.i===20)return `<td style="--tb:${tb(c,j)}">${esc(r.reg||'')}</td>`;
   if(c.i===21)return `<td style="--tb:${tb(c,j)}">${esc(r.page||'')}</td>`;
   return `<td style="--tb:${tb(c,j)}"></td>`}).join('')}</tr>`;
  return {cols,bg,row,wrap:inner=>`<div class="${cls}" style="${vars}">${inner}</div>`}}
 const grHead=o=>`<div class="gh"><div class="gh-lg"><img src="${LOGO}"></div><div class="gh-sc"><span class="mn">جمهورية العراق — وزارة التربية</span><b>${SCHOOL}</b><small>${SCHOOL_EN}</small></div><div class="gh-sj"><span>المادة</span><b${o.subj?'':' class="bl"'}>${o.subj?esc(o.subj):'&nbsp;'}</b></div></div>
- <div class="gh-tt">قائمة درجات الطلاب للعام الدراسي ${esc(o.yr)}</div><div class="gh-mt"><span>الصف: ${esc(o.cls)}</span><span>الشعبة: ${esc(o.sec)}</span><span>عدد الطلاب: ${o.list.length}</span></div>`;
+ <div class="gh-tt">${o.ext?'قائمة درجات طلاب الانتساب':'قائمة درجات الطلاب'} للعام الدراسي ${esc(o.yr)}</div><div class="gh-mt"><span>الصف: ${esc(o.cls)}</span><span>الشعبة: ${esc(o.sec)}</span><span>عدد الطلاب: ${o.list.length}</span></div>`;
 const grFoot=o=>`<div class="grf"><div>اسم المدرس: ${o.teacher?esc(o.teacher):'<span class="dl"></span>'}<small>التوقيع:</small></div><div>اسم المدير: ${o.mgr?esc(o.mgr):'<span class="dl" style="min-width:60mm"></span>'}<small>التوقيع:</small></div></div>`;
 function grTable(o,P,rows){
  return `<table class="grtb"><colgroup>${P.cols.map(c=>`<col style="width:${c.w}mm">`).join('')}</colgroup><thead><tr>${P.cols.map((c,j)=>`<th style="${P.bg(c,j)}">${o.nohead?'&nbsp;':esc(c.h)}</th>`).join('')}</tr></thead><tbody>${rows.map(P.row).join('')}</tbody></table>`}
 function grRows(o){
- const rows=o.list.map((s,i)=>({n:i+1,name:s.name,st:s.out?'منقول':'',reg:s.reg||'',page:s.page||''}));
+ const rows=o.list.map((s,i)=>({n:i+1,name:s.name,st:s.out?'منقول':(s.ext?'انتساب':''),reg:s.reg||'',page:s.page||''}));
  for(let i=0;i<(o.blank||0);i++)rows.push({n:o.list.length+i+1,name:'',st:'',reg:'',page:''});
  return rows}
 function grMeasure(o,P){
@@ -1929,7 +1989,7 @@ function grXRow(n,a){
 function grAddX(){const b=$('#grXC');if(b.children.length>=5){toast('الحد الأقصى 5 أعمدة إضافية');return}b.insertAdjacentHTML('beforeend',grXRow('',8));grPrev();const l=b.querySelector('.grxr:last-child .xn');if(l)l.focus()}
 function grRead(){
  return {th:$('#grD').value,hd:$('#grHd').value,tb:$('#grTb').value,bw:+$('#grBw').value,rs:+$('#grRs').value,hs:+$('#grHs').value,
-  nohead:$('#grH').checked,reg:$('#grRg').checked,eq:$('#grEq').checked,rp:$('#grRp').checked,sb:$('#grSb').checked,tb0:$('#grT0').checked,
+  nohead:$('#grH').checked,reg:$('#grRg').checked,eq:$('#grEq').checked,rp:$('#grRp').checked,sb:$('#grSb').checked,tb0:$('#grT0').checked,xm:($('#grXm')||{}).value||'mix',
   extra:[...document.querySelectorAll('#grXC .grxr')].map(r=>({n:r.querySelector('.xn').value.trim(),a:+r.querySelector('.xa').value})).filter(e=>e.n)}}
 function grPrev(){
  const w=$('#grPv');if(!w)return;
@@ -1953,7 +2013,7 @@ function grDlg(cls,sec){
  ${ck('grT0','ترك اسم المدرس فارغاً (أكتبه بخط اليد)',P.tb0)}
  <div class="two"><div><label>العام الدراسي</label><input id="grY" value="${esc(yr)}" oninput="grPrev()"></div><div><label>اسم المدير</label><input id="grM" value="${esc(db.mgr||'')}" placeholder="الاسم الكامل" oninput="grPrev()"></div></div>
  <label>ألوان التصميم</label>${sel('grD',GR_TH,GR_TH[P.th]?P.th:'teal')}
- <div class="two"><div><label>شكل الترويسة</label>${sel('grHd',GR_HD,GR_HD[P.hd]?P.hd:'stripe')}</div><div><label>شكل الجدول</label>${sel('grTb',GR_TB,GR_TB[P.tb]?P.tb:'zebra')}</div></div>
+ <div class="two"><div><label>شكل الترويسة</label>${sel('grHd',GR_HD,GR_HD[P.hd]?P.hd:'crystal')}</div><div><label>شكل الجدول</label>${sel('grTb',GR_TB,GR_TB[P.tb]?P.tb:'neo')}</div></div>
  <div class="two"><div><label>سماكة خطوط الجدول</label>${sel('grBw',{1:'عادية',2:'واضحة',3:'سميكة',4:'سميكة جداً'},P.bw||2)}</div><div><label>حجم الخلايا والخط</label>${sel('grRs',{1:'عادي',2:'كبير',3:'كبير جداً'},P.rs||1)}</div></div>
  <label>حجم الترويسة</label>${sel('grHs',{0:'عادية',1:'مصغّرة',2:'مصغّرة جداً'},P.hs||0)}
  <label>أعمدة إضافية (اسم العمود وموضعه)</label><div id="grXC">${(P.x||[]).map(e=>grXRow(e.n,e.a)).join('')}</div><button class="btn sm" style="margin-top:8px" onclick="grAddX()">＋ إضافة عمود</button>
@@ -1962,6 +2022,7 @@ function grDlg(cls,sec){
  ${ck('grEq','جعل الصفحة الثانية مثل الأولى في عدد الصفوف (تُكمَل بصفوف فارغة)',P.eq)}
  ${ck('grRp','تكرار الترويسة كاملة في الصفحة الثانية',P.rp)}
  <div class="two"><div><label>صفوف فارغة إضافية</label><input id="grB" type="number" min="0" max="40" inputmode="numeric" value="0"></div><div><label style="display:block">&nbsp;</label><label style="display:flex;gap:8px;align-items:center;margin:0"><input type="checkbox" id="grO" checked style="width:auto"> إظهار المنقولين (حالتهم: منقول)</label></div></div>
+ <label>طلاب الانتساب${(()=>{const n=studentsOf(cls,sec).filter(x=>x.ext).length;return n?' ('+n+' في هذه الشعبة)':''})()}</label>${sel('grXm',{mix:'ضمن القائمة (تُكتب «انتساب» في عمود الحالة)',split:'قائمة منفصلة بعد القائمة الأساسية',only:'طلاب الانتساب فقط',none:'بدون طلاب الانتساب'},P.xm||'mix')}
  <small style="color:var(--mut);display:block;margin-top:8px">تُطبع على ورقة A4 بوجهين. في نافذة الطباعة فعّل «الطباعة على الوجهين» و«طباعة الخلفيات».</small>
  <div class="btns" style="margin-top:14px"><button class="btn gold" onclick="grDo(${J(cls)},${J(sec)})">🖨 طباعة / حفظ PDF</button><button class="btn blue" onclick="grXLS(${J(cls)},${J(sec)})">⬇ تنزيل Excel</button></div>
  <div style="margin-top:12px;padding:10px;border:1px dashed var(--g2);border-radius:14px"><b style="color:var(--g1);font-size:14px">📦 تنزيل جميع الصفوف والشعب معاً</b><small style="display:block;color:var(--mut);margin:4px 0 8px">بنفس المادة والإعدادات أعلاه، لكل شعبة في المدرسة ملف واحد. اسم المدرس يُؤخذ تلقائياً من الجدول الأسبوعي لكل شعبة.</small>
@@ -1974,6 +2035,12 @@ function grFill(cls,sec){
 function grSecs(cls,sec,all){
  if(!all)return[[cls,sec]];
  const o=[];Object.keys(db.structure).forEach(c=>db.structure[c].forEach(s=>o.push([c,s])));return o}
+function grParts(c,s,xm){
+ const l=grList(c,s),ex=l.filter(x=>x.ext),rg=l.filter(x=>!x.ext);
+ if(xm==='split')return [[rg,0],[ex,1]].filter(p=>p[0].length);
+ if(xm==='only')return ex.length?[[ex,1]]:[];
+ if(xm==='none')return rg.length?[[rg,0]]:[];
+ return l.length?[[l,0]]:[]}
 function grList(c,s){
  let list=studentsOf(c,s);
  if($('#grO').checked)list=[...list,...db.students.filter(x=>x.out&&x.cls===c&&x.sec===s)].sort(cmp);
@@ -1990,12 +2057,12 @@ function grDo(cls,sec,all){
  const yr=$('#grY').value.trim(),mgr=$('#grM').value.trim(),blank=Math.max(0,Math.min(40,parseInt($('#grB').value)||0));
  let html='',n=0;
  grSecs(cls,sec,all).forEach(([c,s])=>{
-  const list=grList(c,s);if(!list.length)return;
-  const o=Object.assign({cls:c,sec:s,yr,mgr,blank,list},ro);
-  html+=subs.map(sb=>grSheet(Object.assign({},o,{subj:sb,teacher:grTch(ro,c,s,sb,subs.length>1,all)}))).join('');n++});
+  grParts(c,s,ro.xm).forEach(([list,isx])=>{
+   const o=Object.assign({cls:c,sec:s,yr,mgr,blank,list,ext:isx},ro);
+   html+=subs.map(sb=>grSheet(Object.assign({},o,{subj:sb,teacher:grTch(ro,c,s,sb,subs.length>1,all)}))).join('');n++})});
  if(!n){toast('لا يوجد طلاب في '+(all?'المدرسة':'هذه الشعبة'));return}
  db.mgr=mgr;
- db.grp={th:ro.th,hd:ro.hd,tb:ro.tb,bw:ro.bw,rs:ro.rs,hs:ro.hs,eq:ro.eq,rp:ro.rp,sb:ro.sb,tb0:ro.tb0,reg:ro.reg,x:ro.extra,rg:(db.grp||{}).rg};save();
+ db.grp={th:ro.th,hd:ro.hd,tb:ro.tb,xm:ro.xm,bw:ro.bw,rs:ro.rs,hs:ro.hs,eq:ro.eq,rp:ro.rp,sb:ro.sb,tb0:ro.tb0,reg:ro.reg,x:ro.extra,rg:(db.grp||{}).rg};save();
  logA('طباعة سجل درجات',(all?'كل الصفوف ('+n+' شعبة) — ':cls+' / '+sec+' — ')+(ro.sb?'مادة فارغة ×'+cp:subs.join('، ')));
  closeModal();
  printNamed(html,'سجل درجات '+(ro.sb?'':subs.join(' '))+' '+(all?'كل الصفوف':cls+' '+sec))}
@@ -2022,16 +2089,16 @@ function grXLS(cls,sec,all){
  const iSt=cols.findIndex(c=>c.i===2),iRg=cols.findIndex(c=>c.i===20),iPg=cols.findIndex(c=>c.i===21);
  const sheets=[];let n=0;
  grSecs(cls,sec,all).forEach(([c,s])=>{
-  const list=grList(c,s);if(!list.length)return;n++;
+  grParts(c,s,ro.xm).forEach(([list,isx])=>{n++;
   subs.forEach((sb,i)=>{
    const teacher=grTch(ro,c,s,sb,subs.length>1,all);
-   const rows=[[SCHOOL,...pad(W-1)],['سجل درجات المدرسين للعام الدراسي '+yr,...pad(W-1)],['المادة: '+sb,'الصف: '+c,'الشعبة: '+s,...pad(W-3)],pad(W),heads];
-   list.forEach((st,k)=>{const r=pad(W);r[0]=k+1;r[1]=st.name;if(iSt>=0)r[iSt]=st.out?'منقول':'';if(iRg>=0)r[iRg]=st.reg||'';if(iPg>=0)r[iPg]=st.page||'';rows.push(r)});
+   const rows=[[SCHOOL,...pad(W-1)],['سجل درجات المدرسين للعام الدراسي '+yr+(isx?' — طلاب الانتساب':''),...pad(W-1)],['المادة: '+sb,'الصف: '+c,'الشعبة: '+s,...pad(W-3)],pad(W),heads];
+   list.forEach((st,k)=>{const r=pad(W);r[0]=k+1;r[1]=st.name;if(iSt>=0)r[iSt]=st.out?'منقول':(st.ext?'انتساب':'');if(iRg>=0)r[iRg]=st.reg||'';if(iPg>=0)r[iPg]=st.page||'';rows.push(r)});
    for(let k=0;k<blank;k++){const r=pad(W);r[0]=list.length+k+1;rows.push(r)}
    rows.push(pad(W));
    const f=pad(W);f[0]='اسم المدرس: '+teacher;f[W-1]='اسم المدير: '+mgr;rows.push(f);
-   const nm=all?((sb?sb.slice(0,9)+' ':'')+c.slice(0,12)+' '+s):(sb||('نسخة '+(i+1)));
-   sheets.push({name:nm,w:cols.map(x=>x.i===0?6:x.i===1?36:x.i===2?12:x.i===20?12:x.i===21?10:15),merges:[{s:{r:0,c:0},e:{r:0,c:W-1}},{s:{r:1,c:0},e:{r:1,c:W-1}}],aoa:rows})})});
+   const nm=((all?((sb?sb.slice(0,9)+' ':'')+c.slice(0,12)+' '+s):(sb||('نسخة '+(i+1))))+(isx?' انتساب':'')).slice(0,31);
+   sheets.push({name:nm,w:cols.map(x=>x.i===0?6:x.i===1?36:x.i===2?12:x.i===20?12:x.i===21?10:15),merges:[{s:{r:0,c:0},e:{r:0,c:W-1}},{s:{r:1,c:0},e:{r:1,c:W-1}}],aoa:rows})})})});
  if(!n){toast('لا يوجد طلاب في '+(all?'المدرسة':'هذه الشعبة'));return}
  logA('تنزيل سجل درجات Excel',(all?'كل الصفوف ('+n+' شعبة) — ':cls+' / '+sec+' — ')+(ro.sb?'مادة فارغة ×'+cp:subs.join('، ')));
  saveSheets(sheets,'سجل-درجات-'+(all?'كل-الصفوف':cls+'-'+sec)+'-'+todayStr());closeModal()}
@@ -2332,7 +2399,7 @@ function parseSheets(wb){
   let hr=-1,map={};
   for(let r=0;r<Math.min(rows.length,12);r++){
    const m={};rows[r].forEach((c,ix)=>{const t=norm(c);if(!t)return;
-    if(t.includes('صف')&&!t.includes('صفحه')&&t.includes('شعب'))m.combo=ix;else if(t.includes('صفحه'))m.page=ix;else if(t.includes('قيد'))m.reg=ix;else if(t.includes('شعبه'))m.sec=ix;else if(t.includes('صف')||t.includes('مرحله'))m.cls=ix;else if(t.includes('اسم'))m.name=ix});
+    if(t.includes('صف')&&!t.includes('صفحه')&&t.includes('شعب'))m.combo=ix;else if(t.includes('صفحه'))m.page=ix;else if(t.includes('قيد'))m.reg=ix;else if(t.includes('حاله'))m.st=ix;else if(t.includes('شعبه'))m.sec=ix;else if(t.includes('صف')||t.includes('مرحله'))m.cls=ix;else if(t.includes('اسم'))m.name=ix});
    if(m.name!==undefined){hr=r;map=m;break}
   }
   let start=hr+1;
@@ -2350,7 +2417,7 @@ function parseSheets(wb){
        let cc=g('cls'),ss=g('sec');
     if(map.combo!==undefined){const z=splitCS(g('combo'));cc=z.c;ss=z.s}
     if(!cc&&shc.c)cc=shc.c;if(!ss&&shc.s)ss=shc.s;
-    all.push({name:name.replace(/\s+/g,' '),reg:g('reg'),page:g('page'),cls:cc.replace(/\s+/g,' ').trim(),sec:ss.replace(/^شعبة\s*/,'').trim()});
+    all.push({name:name.replace(/\s+/g,' '),reg:g('reg'),page:g('page'),st:g('st'),cls:cc.replace(/\s+/g,' ').trim(),sec:ss.replace(/^شعبة\s*/,'').trim()});
   }
  });
  if(!all.length){toast('لم يُعثر على أسماء في الملف');return}
@@ -2364,9 +2431,9 @@ function parseSheets(wb){
   const tc=$('#iC')?.value.trim()||'',ts=$('#iS')?.value.trim()||'';
   if(need&&(!tc||!ts)&&all.some(x=>(!x.cls&&!tc)||(!x.sec&&!ts))){toast('حدّد الصف والشعبة');return}
   snapshot();let add=0,upd=0;
-  all.forEach(x=>{const cls=(x.cls||tc).replace(/[|\/]/g,'-'),sec=(x.sec||ts).replace(/[|\/]/g,'-');
+  all.forEach(x=>{const es=extSplit(x.name);x.name=es.n;x.ext=(es.e||/انتساب/.test(x.st||''))?1:0;const cls=(x.cls||tc).replace(/[|\/]/g,'-'),sec=(x.sec||ts).replace(/[|\/]/g,'-');
    const d=db.students.find(s=>s.cls===cls&&s.sec===sec&&norm(s.name)===norm(x.name));
-   if(d){if(x.reg)d.reg=x.reg;if(x.page)d.page=x.page;upd++}else{db.students.push({id:uid(),name:x.name,reg:x.reg,page:x.page,cls,sec,photo:''});add++}
+   if(d){if(x.reg)d.reg=x.reg;if(x.page)d.page=x.page;if(x.ext)d.ext=1;upd++}else{db.students.push({id:uid(),name:x.name,reg:x.reg,page:x.page,cls,sec,photo:'',ext:x.ext?1:0});add++}
    ensureStruct(cls,sec)});
   db.students.sort(cmp);logA('استيراد طلاب من Excel',`إضافة ${add} وتحديث ${upd}`);save();closeModal();toast(`تمت إضافة ${add} وتحديث ${upd}`);render();
  };
@@ -2378,7 +2445,7 @@ let FIREBASE_CONFIG={apiKey:'AIzaSyBhF8LxS7rXV7AEqOghMB1_Dqye8dpsDxM',authDomain
 const cloud={on:false,tried:false,st:{},se:{},cfg:'',legacy:null,mig:false,srv:{},got:{},pend:{},defer:{},pr:false,dirty:false,err:false};
 let FS=null;
 const stab=o=>{if(o===null||typeof o!=='object')return JSON.stringify(o);if(Array.isArray(o))return'['+o.map(stab).join(',')+']';return'{'+Object.keys(o).sort().map(k=>JSON.stringify(k)+':'+stab(o[k])).join(',')+'}'};
-const stuO=s=>({name:s.name||'',reg:s.reg||'',page:s.page||'',cls:s.cls||'',sec:s.sec||'',photo:s.photo||'',since:s.since||'',hist:Array.isArray(s.hist)?s.hist:[],bn:+s.bn||0,out:s.out?{d:s.out.d||'',to:s.out.to||'',note:s.out.note||'',by:s.out.by||''}:null});
+const stuO=s=>{const es=extSplit(s.name||'');return {name:es.n,ext:(s.ext||es.e)?1:0,reg:s.reg||'',page:s.page||'',cls:s.cls||'',sec:s.sec||'',photo:s.photo||'',since:s.since||'',hist:Array.isArray(s.hist)?s.hist:[],bn:+s.bn||0,out:s.out?{d:s.out.d||'',to:s.out.to||'',note:s.out.note||'',by:s.out.by||''}:null}};
 const sameStu=(a,b)=>!!a&&a.name===b.name&&a.reg===b.reg&&a.page===b.page&&a.cls===b.cls&&a.sec===b.sec&&a.photo===b.photo&&(a.since||'')===(b.since||'')&&(a.bn||0)===(b.bn||0)&&JSON.stringify(a.out||null)===JSON.stringify(b.out||null)&&JSON.stringify(a.hist||[])===JSON.stringify(b.hist||[]);
 const cfgObj=()=>({structure:Object.entries(db.structure).map(([c,s])=>({c,s})),lessons:db.lessons,behaviors:db.behaviors,code:db.code,wa:db.wa||{},fd:db.fd||1,tt:JSON.stringify(db.tt||{}),users:JSON.stringify(db.users||[]),al:db.al||{},mgr:db.mgr||'',ss:+db.ss||3,sig:db.sig||'',tg:db.tg||{},chan:db.chan||'wa',yr:db.yr||'',grp:JSON.stringify(db.grp||{}),v:db.v||1});
 /* الجلسات تُخزَّن في مستند لكل (صف+شعبة+شهر) لتقليل عدد القراءات */
@@ -2529,7 +2596,8 @@ if('serviceWorker' in navigator&&/^https?:$/.test(location.protocol))addEventLis
 
 /* ---------- بيانات الطلاب المبدئية (من ملف سجلات_درجات_المدرسين.xlsx) ---------- */
 const SEED=[["الرابع العلمي","أ",["احمد حيدر رحمن","احمد وسيم خليل بجاي","احمد يوسف عايد","حسن احمد خلف","حسن اسعد حسن","حسن علي جادم","حسن ماهر لطيف احمد","حسن مصطفى احمد","حسين حازم عباس","حسين سيف علي","حسين عدي جاسم","حسين علاء ياسين","حسين عمر حسن","حسين ماجد سامي","حسين ماجد عبد الحميد عبد الزهره","حسين مشتاق حسين","رضا صباح عبد العزيز غلوم","رضا عباس جبار بديوي","رضا لؤي جواد","زين العابدين هاني هادي","سجاد محمد راضي حسن","عباس حيدر خالد عباس","عباس عبد الامير عبود عبد النبي","عبد الرحمن حيدر مطلك","علي احمد رعد","علي احمد سهيل","علي جمعه عبد علي","علي حسن علي حسن","علي حسنين عبد الامير","علي صلاح حسوني","علي طعمه حمادي","علي عماد عبد الله جلوب","علي لؤي شاكر","علي يوسف عبد الساده عباس","عيسى حسين جميل","قاسم ستار جبار","قاسم صباح عبد الساده","قاسم عدي ناصر","كرار حيدر ابراهيم مالك","كرار محمد حسن سلمان","محسن حسن كاظم","محسن حيدر حافظ","محمد جعفر محمد ناجي","محمد علي هادي","محمد مهدي يحيى جاسم","مرتضى احمد جاسب زيبق","مصطفى وسام علي حسن","مهدي ضياء منير","مهدي محمد عبد الرحمن يوسف","يوسف علي جاسم"]],["الرابع العلمي","ب",["احمد علي عبد الامير رحيمه","احمد محمد كاظم ناصر","اكرم مجيد حسين","جواد كاظم جواد كاظم","حسن فرقد محمد عيسى","حسين ابراهيم خليل حسين","حسين حبيب ظاهر وشيل","حسين حيدر زراك سريع","حسين علي نجم عبود","حسين مازن غالب عبد الامير","رضا منذر عباس","سجاد رشاد عباس","سجاد صفاء رسن جحين","سيف اسامه سالم عبد السيد","طه صلاح عبد الحسين","عباس احمد مهدي صالح","عباس عبد الزهرة كاظم","عباس محمد نجمخ ثاني","عباس هاشم حبيب معتوق","عبد العزيز اياد عبد العزيز","علي حازم ظاهر عبودي","علي ميثاق عبد الواحد","كاظم احمد كاظم عبد علي","كاظم علي كاظم","كريم قاسم شرجي","مجتبى حسن عبد الامير حسين","محسن هاني عبد الرضا","محمد امجد عبد المطلب","محمد علي احمد داود حاتم","محمد علي كاظم سلمان","محمد علي موسى كاطع ياسر","محمد قحطان جواد محسن","محمد ماجد حميد عبد العباس","مرتضى حسام عباس علي","مسلم وسام عبد الرضا","مصطفى تحسين محسن يونس","منتظر احمد خليل حسين","مهدي جاسم مجبل حميد","مهدي حسن حسين علي","مهدي صلاح مهدي","مهدي عقيل مهدي عبد الامام","ياسين عدي صباح","يوسف سلوان عدنان عبد الله","يوسف نجم هادي نجم"]],["الرابع العلمي","ج",["احمد حسن هاشم علي","احمد شهاب احمد خليل","احمد ماجد رسول","احمد هيثم لطيف","جعفر مخلص خلف مكاش","حسين ضرغام نعيم جمعه","حسين علي عجيل خيون","حسين مشتاق عبد الكريم","زين صدام صبيح","سجاد حيدر مالك خالد","سجاد علي جاسم محمد","سجاد وسام عبد الرضا عبد الحسين","ضرغام ثائر كاسب","عباس حسن محمد حسين","عباس عبد الحسين سلمان شنيشل","عباس عبد الزهرة عبد الله","عباس عرفات نعيم جمعه","عباس علاء جاسم","عباس علي حسين جلوب","عباس فاضل حاتم علي","عباس فراس فوزي لطيف","عباس محمود سلطان","عباس منتظر ياسين طاهر","عباس نعيم عبد الكريم عبودي","عبد الهادي جلال عبد الهادي","علي باسم محمد كريم","علي حسن عبد الخالق","علي ربيدان دحري مطلك","علي عبد الهادي سالم جار الله","علي مصطفى عبد الجبار ياسر","عيسى محمد عيسى عبد الرسول","فهد عامر رهيف","قاسم حيدر عادل علي","كرار مرتضى جاسم حسين","محمد الباقر حيدر هاشم","محمد باقر علي محمد عبد الرضا","محمد صباح علي حسين","محمد علي عاصي سلمان","محمد علي عبد المنعم مهدي","محمد عماد احمد عيسى","محمد مرتضى ناظم سمير","مصطفى خالد كاظم عطوان","مصطفى موفق كمبوت شايع","منتظر محمد صالح مهدي","مهدي حيدر محمد حسن","مهدي عبد الامير عيد الخضر عساف","مهدي عبد الحسين محمد سويد","نور الدين محمد خضير حسين"]],["الرابع الأدبي","أ",["ابراهيم عامر عبد الرزاق خليل","احمد صالح عبد الزهرة كاظم","احمد ياسين سعد","جعفر توفيق عبد الرحمن","حسن المجتبى علي حمد","حسن علي عبد الزهرة","حسين حازم عبد الحسين","حسين عقيل حسن","حسين علي خليل","حسين عماد صباح","حسين عماد عبد الزهرة","حسين عماد غازي","حسين مشتاق صالح حسين","حسين مصطفى صالح","حسين هيثم هاشم مجيد","خالد احمد زكي","رضا جعفر موسى","سجاد حيدر محمد","سجاد قيس عبد الحسن","سيف وسام حامد","عباس عقيل عباس مكي","عبدالرحمن علي سالم","علي احمد عوده","علي السجاد هشام جابر","علي وسام فوزي","كاظم احمد حسين","كرار شهاب احمد نجم","محمد المهدي عصام بكر","محمد رضا حسن عدنان","محمد وليد فيصل","مصطفى عباس هاشم","مهدي حسن هادي جاسم","مهدي علي فاضل جابر","يوسف محمد حافظ","يوسف ياسين خضير فزع"]],["الرابع الأدبي","ب",["ابا الفضل فارس عبد عكار","احمد ابراهيم عجيل","حسن بسام حاجم سلطان","حسين حازم كاصد","حسين علاء عبد الكريم نعمة","حسين علي عبد الحسين حميد","حسين علي ناظم","حسين مرتضى كريم جميل","رضا محمد خضير عبد الحسن","سجاد علاء علي احمد","سجاد نجم عبدالله","عباس صباح رحم جوده","عباس صدام اسماعيل","عباس علي خلف طلال","عباس كريم عبد العالي","عبد الوهاب موسى احمد","علي اياد عبد الكريم عوده","علي رضا مثنى عباس","علي سهيل نحم موسى","علي عبد الواحد عيد الحسين","علي مهيمن صلاح","فاضل عباس فاضل هلال","كرار علي عدنان","مجتبى محمد كاظم عبد الرضا","محمد خالد عيال هتيمي","محمد عبد الله سلمان","محمد مرتضى حسين","مرتضى حسام عبد الخالق","مرتضى محمد كاظم شويح","مسلم اسعد كاظم عبد الكريم","مصطفى اسعد كاظم صيهود","مصطفى محمد كاظم عبد الكريم","منتظر ميثم ضياء محمد"]],["الخامس العلمي","أ",["احمد حيدر خالد عباس","احمد علاء عبد الخالق","احمد هاني عبد الرضا","اياد حامد حميد","جعفر هاني داوود حاتم","حسن حيدر سامي","حسن محسن صالح عبد الواحد","حسين علاء حسين عبدالله","حسين علي عباس حمزه","حسين علي عبد الحسين جاسم","حيدر علي جاسم","رضا علي ناظم سلمان","زين العابدين احمد خليل","زين العابدين حيدر حسين","سجاد احمد قاسم شبيب","سجاد صلاح عبد الحسين لفته","سجاد كريم جميل حميد","صادق مرتضى جاسم حسين","عباس احمد عبدالحسين هاتو","عباس عادل زيبك سعيد","عباس علي هادي نجم","عباس مهدي كاظم مهدي","علي السجاد فؤاد عبد الرزاق","علي حسين حنون بدر","علي حسين سمير قاسم","كرار حيدر زغير علوان","كرار حيدر وداد عبد الحليم","كرار عبد مرزوق عايد","كرار عقيل عبد الكريم خليل","كرار محمد عبد الحسين","محمد اركان يحيى سلمان","محمد اياد كامل رعيد","محمد علي مجيد شبل","محمد قاسم كاظم","مصطفى اسعد عزيز","مصطفى رعد عبدالواحد","مقتدى علي طالب حبيب","مهدي عبد اللطيف عباس","ياسر صباح جاسم محمد علي","يوسف عقيل جاسم"]],["الخامس العلمي","ب",["احمد مصلح كامل جعفر","امير حيدر صباح لفتة","حسن علي طالب طه","حسن محمد صادق فاضل","حسين علي حامد حسين","حسين علي حميد نعيم","حسين علي عباس علي","حسين قصي رمضان عبد علي","حسين نجاح حمود يعقوب","سجاد هاني خلف عبد الساده","سجاد هشام راضي عبد الواحد","سجاد ياسين حمادي","سعد سجاد علاء عوده\\","عباس حسنين محمد","عباس عدي عبد الجبار","عباس واثق اسحاق طه","عباس ولاء هاشم عبود","عباس وليد عبد علي احمد","علي احمد عبد الله اسماعيل","علي المرتضى اسامة سليم","علي حسين موسى","علي عبد محسن","علي كاظم خلف كاظم","علي محمد عبد الكريم عبد العالي","علي محمد عبد الكريم مخيمر","علي محمد مهدي داوود","علي مهند عبد العزبز حبيب","ليث محمد ايوب درويش","محمد حسن علي جاس","محمد ضياء حسين علي","محمد وسام سالم عبد الدايم","مرتضى احمد فائز","مرتضى سعد مهدي بديوي","مرتضى ميثاق عبد الحسين","مصطفى انصاف حمد مجبل","مصطفى عباس حمد يوسف","مصطفى عباس زيارة","منتظر حيدر جابر محمد","منتظر عدنان محيسن كاظم","مهدي امير عبد العالي","مهدي مثنى كريم ظاهر","وسام علي كاظم فالح","يوسف عبد الله نجم الدين","يوسف يعقوب رزاق"]],["الخامس العلمي","ج",["حسن هاشم حسين علي","حسين حسن مهدي","حسين عباس سلمان","حسين علي هاشم زغير","حسين موفق عبد الله","حمزه ماجد محمود جاسم","حيدر محمد سلمان","خالد عادل جميل دهش","ذنون علي عبد الخضر","رضا احمد داوود سلمان","زين العابدين محمد نجم","زين العابدين مدين عبد الجبار","سجاد احمد عادل","سجاد عباس داوود سلمان","سجاد قصي مالك","سجاد وسام سالم","عباس ابراهيم عبد الحسين","عباس جابر فاضل جابر","عباس جواد كاظم علي","عبد الرحمن تحسين فاضل","علي الكرار هيثم عبد الرضا","علي رائد صباح صالح","علي قحطان عدنان عبد الحسين","علي موعد مصطفى","علي نزار راضي لعيبي","علي واثق عبد الحسن بستان","علي وائل يوسف","فيصل هشام جابر","قاسم عيدان فلس","كرار حيدر عادل اسماعيل","كرار حيدر علي عبد الحسين","كرار محمد حامد","محمد احمد داوود سلمان","محمد باقر علاء عبد المحسن","محمد رضا رائد صباح صالح","محمد كرار سالم حسين","مرتضى ماجد خلف","مصطفى علي عبد ناصر","منتظر نعيم سلمان","يوسف احمد راضي"]],["الخامس الأدبي","أ",["احمد رائد سلمان","باقر زين العابدين محسن","تقي احمد سهيل","حسن المجتبى محمد رعد","حسن حيدر عبد اللطيف","حسين سالي عبد الخالق","حسين سعد عزيز","حسين صالح حبيب","حسين صلاح عبد الهادي","حسين علاء ناظم","حسين علي كاظم مسنسل","رضا رعد يابر","رضا محمد خضير مخرب","رضا منتصر عبد النبي حسن","رضا وسام حافظ","سجاد زياد علي","سجاد عادل محسن","عباس مؤيد جبار","علي الهادي احمد جاسم","فضل واثق مجيد","كاظم حسين عبد اللطيف","كرار عدنان حسن","محمد جمعة ظاهر","محمد فارس محمد عبود","محمد ياسين خلف","مرتضى عقيل جاسم","ياسر عباس فاضل","يوسف مهند كاظم"]],["الخامس الأدبي","ب",["اياد احمد كاظم","حسين محمد جاسم عبد الزهرة","حسين محمد راضي حسن","حيدر انمار محمد عاتي","زين العابدين علي محمد","سيف صلاح حسن","عباس حسين علي عوده","عباس قيس عبدالله جابر","عبدالله صفاء محمود","عقيل نوري خيري","علي جاسم محمد فاضل","علي حسين شاكر ياسر","علي صباح بارح","علي ضياء عبد الجليل","علي عماد عباس","علي وسام علي حسن","فضل فراس عماد","قاسم غسان قاسم","مجتبى نزار كامل","محمد ثائر علي","محمد حيدر عدنان","محمد خالد سويد","محمد رضا حسن جابر","محمد صفاء حسين حمادي","مرتضى احمد ثجيل","منتظر عباس فاضل","مهدي حسين سعود عزيز","ناصر جمال ناصر"]],["السادس العلمي","أ",["أبوالفضل جمعة ظاهر","حسن جاسم محمد","حسن حازم جواد","حسن حبيب سلمان","حسن ستار جابر","حسن فلاح عبد الحسن","حسين رحيم كاووش","حسين صباح دحام","حسين طه ياسين","حسين علي خليل","حسين علي عبدالأمير","حسين علي عدنان","حيدر جابر شينخر","حيدر شاكر طاهر","رضا حيدر جاسب","رضا سعد نجم","رضا صلاح علي حسن","زين العابدين شاكر طاهر","زين العابدين عباس جبار","زين العابدين قيس مجيد","سجاد علي لطيف","سجاد محمد جاسم","سيف حسن عبد الهادي","سيف مهند سعود عزيز","عباس جواد كاظم","عباس رياض عبدالله","عباس علي عبد الجبار","عباس فائز حميد انتساب","عباس كاظم غازي مانع","عباس محمد عبد الزهرة","عبدالله محمد جاسم مراد","عبد النبي وسام عبد النبي","عقيل مسلم مجيد","على حيدر سهيم","علي حسين طالب","علي رحيم مجيد","علي قيس عاتي انتساب","علي محمد ماهر","فؤاد غيث صاحب امين انتساب","ماجد عبد الله عبد الزهرة","محمد صادق عقيل عبد العالي","محمد عدنان قيس","محمد عمار منصور","محمد فاروق خميس","محمد نعيم ياسين","مصطفى بهاء حسين","مصطفى عصام شاكر","مصطفى فاضل عباس","منتظر حسنين عبدالزهرة","منتظر فلاح عبد الحسين","منتظر مهند ظاهر","منتظر وليد جاسب","مهدي عقيل عبد العالي","ياسر أحمد قاسم","يوسف ميثم فيصل"]],["السادس العلمي","ب",["احمد عدي عبدالزهرة انتساب","أبراهيم رائد زياره","أحمد حازم أحمد","أحمد مصطفى جمعة","جاسم زيد هلال انتساب","حسن عباس غازي","حسين أسعد عباس","حسين أياد عبد الكريم","حسين جبر ماضي","حسين علي محمد","حسين محمد جمعة انتساب","حسين كاظم سالم عودة","حسين مؤيد احمد","ذو الفقار علي سالم","رضا حسين حنون","رضا رائد كاظم عبد الله","زين العابدين هاشم حبيب","سجاد حيدر سمير","سجاد عماد كاظم","سجاد مسلم طاهر","عباس داوود عبد الصادق","عباس عقيل سامي","عباس فراس عباس","عباس محمد خضير","عبدالله محمد خضير انتساب","على حسن حميد صالح","علي السجاد هيثم عبد الرضا","علي أحمد نصر","علي أياد عبد الحميد","علي جواد كاظم","علي غيث قاسم","علي كامل فالح","علي محمد حميد وادي انتساب","علي مصطفى جمعة","فضل أحمد نجم","فيصل وليد فيصل","قاسم عيسى ناظر","كرار سعد كاطع","كرار فؤاد صالح انتساب","محسن أحمد جاسب انتساب","محمد حسن بدر","محمد خزعل يوسف","محمد راضي كامل","محمد رضا علاء عبد المحسن","محمد قاسم جعفر","محمد قاسم نعمة","مرتضى رحيم سلمان","مرتضى وليد جاس","مصطفى أحمد نصر","منتظر أحمد عبدالله","منتظر معتز عبد الحسين","مهدي عادل كاظم","مهدي معتز عبد الحسين","مهند أنور ناظر","نشأت جهاد قاسم","يوسف خزعل يوسف"]],["السادس العلمي","ج",["الحسن عصام حمزة","أحمد أبراهيم حسن","أحمد حكمت آمين","حسن سجاد خزعل","حسين سجاد خزعل","حسين عبد المطلب قاسم","حسين وسام عباس","حسين كاظم حميد","رضا عامر عبد الحسين","رضا عدي عودة راهي","رضا مجيد حسين انتساب","زيدون عبد الخالق ياسر","زين العابدين على كاظم","زين العابدين محمد ليث","سجاد كاظم حسن","سجاد محمد عبد العزيزغلوم","سلمان حسين جميل","صادق فريد فالح","عباس أحمد قاسم خضير","عباس أسعد عباس","عباس جاسم محمد علي انتساب","عباس حسام عباس علي","عابس حيدر طعمة عباس","عباس عبد الأمير صالح","عباس عقيل كاظم","عباس ماجد حميد","عباس محسن صالح","عباس ميثم عباس","على أياد عبد العزيز","علي حسنين عبد الزهرة","علي حسن علي","علي ريسان جبار","علي عدنان زيبك","عهد محمد كاظم","قاسم فلاح عبد الحسن","كاظم أحمد كاظم","كرار حيدر عبد الأمام","كرار حيدر عبد الباقي","كرار محمود رزاق","كاظم أسعد كاظم","محمد أياد غازي","محمد باسم قاسم","محمد توفيق زعلان","محمد حسين سعيد","مرتضى يحيى عبد الهادي انتساب","مسلم عقيل هادي","مصطفى مسلم عبد الباقي","مصطفي محمد كاظم","منتظر جمال صابر","منتظر محمد علي","مهدي عباس حمد","مهدي عمار هارون","مهيمن فراس صالح","وسام عباس علي"]],["السادس الأدبي","أ",["احمد محمد ابراهيم","باقر ستار جبار","باقر طالب هالك","جابر علاء جابر","جعفر صادق احمد عاتي","حسين احمد عبدالباقي","حسين بسام عبد الغني","حسين رائد حبيب","حسين ستار جابر","حسين عامر نعيم","حسين علاء عباس","حسين علي عبد الرضا","حسين علي هادي","حسين قصي حميد","حسين ياسين جباره شهيب","حيدر عباس حسن","رسول ياسين يونس","رضا محمد بدر","رضا منعم حاجم","زين العابدين حسين دويج","سجاد احمد جبار","سجاد حسن كاطع","ضياء الدين عيسى يونس","عباس حسين كريم صيهود","عباس حيدر سلمان","عباس فريد ابراهيم","عباس كاظم سالم","علي بشير فالح","علي جاسم محمد","علي عبد الرضا عبد الرزاق","علي محمد علي","علي مصطفى عبد الحسين","قاسم امين ابراهيم","كرار علي طاهر","كرار محمد جبار ديوان","كرار محمد كاظم","محسن غالب سويد","مصطفى باسم قاسم","مصطفى محمد جاسم","مصطفى منتصر محسن","منتظر حسن عيال","منتظر عقيل مسلم","منتظر فالح حسن","مؤيد فالح حسن"]]];
-function applySeed(x){x.structure={};x.students=[];SEED.forEach((g,ci)=>{const c=g[0],sc=g[1];(x.structure[c]=x.structure[c]||[]).push(sc);g[2].forEach((n,i)=>x.students.push({id:'q'+ci+'_'+String(i+1).padStart(3,'0'),name:n,reg:'',page:'',cls:c,sec:sc,photo:''}))});x.students.sort(cmp);x.seeded=1}
+function extSplit(n){n=String(n||'').replace(/\s+/g,' ').trim();const m=n.match(/^(.*?)[\s\-–—(]*\(?\s*انتساب\s*\)?\s*$/);return m&&m[1].trim()?{n:m[1].trim(),e:1}:{n,e:0}}
+function applySeed(x){x.structure={};x.students=[];SEED.forEach((g,ci)=>{const c=g[0],sc=g[1];(x.structure[c]=x.structure[c]||[]).push(sc);g[2].forEach((n,i)=>{const es=extSplit(n);x.students.push({id:'q'+ci+'_'+String(i+1).padStart(3,'0'),name:es.n,ext:es.e,reg:'',page:'',cls:c,sec:sc,photo:''})})});x.students.sort(cmp);x.seeded=1}
 
 /* ---------- INIT ---------- */
 (async()=>{
@@ -2539,6 +2607,7 @@ function applySeed(x){x.structure={};x.students=[];SEED.forEach((g,ci)=>{const c
  db=d?Object.assign(defDB(),d):defDB();
  const fresh=!d||(!d.seeded&&!(d.students&&d.students.length)&&!(d.sessions&&d.sessions.length));
  if(fresh)applySeed(db);
+ {let fx=0;(db.students||[]).forEach(s=>{const es=extSplit(s.name);if(es.e){s.name=es.n;s.ext=1;fx++}});if(fx){db.students.sort(cmp);idbPut('db',db)}}
  if(!d||fresh)idbPut('db',db);
  if((d||fresh)&&FIREBASE_CONFIG.apiKey){cloud.legacy=JSON.parse(JSON.stringify(fresh?db:d));if(d&&!(await idbGet('legacy_backup')))idbPut('legacy_backup',d)}
  idbGet('pwa_hide').then(v=>{pwaHide=!!v;if(view.n==='home')render()});
